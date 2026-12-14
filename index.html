@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Test GitHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Website đầu tiên của tôi</h1>
+        <p>HTML + CSS + JavaScript</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Chức năng chào người dùng -->
+        <section class="card">
+            <h2>Xin chào!</h2>
+
+            <p>Đây là trang web cơ bản để bạn thử Git, GitHub và Vercel.</p>
+
+            <label for="nameInput">Nhập tên của bạn:</label>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Ví dụ: Thái"
+            >
+
+            <button id="helloButton">
+                Nhấn để chào
+            </button>
+
+            <p id="message" class="message"></p>
+        </section>
+
+        <!-- Chức năng bộ đếm -->
+        <section class="card">
+            <h2>Kiểm tra JavaScript</h2>
+
+            <p>
+                Bạn đã nhấn nút
+                <strong id="clickCount">0</strong> lần.
+            </p>
+
+            <button id="countButton" class="secondary">
+                Tăng bộ đếm
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Website thực hành GitHub - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
